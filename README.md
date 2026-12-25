@@ -697,6 +697,8 @@ A: 支援所有現代瀏覽器（Chrome、Firefox、Safari、Edge 等）。如�
 
 本專案採用 MIT 授權條款。詳見 [LICENSE](LICENSE) 檔案。
 
+罕用字對照表取自 Unicode 的 Unihan 資料，授權見 [LICENSE-UNICODE.txt](https://github.com/doggy8088/opencc-js/blob/main/LICENSE-UNICODE.txt)。
+
 ## 貢獻
 
 歡迎提交 Issue 或 Pull Request！

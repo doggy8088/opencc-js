@@ -33,6 +33,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **`twp`**：「圖像→影象」改為「影像」，「類模板→類别範本」改為「類別範本」，「審核→稽覈」改為「稽核」。從 `twp` 反向轉換時，「影像」會轉成「圖像」。
 - **`cn` 轉 `jp`**：來源補丁共用，所以也會套用以上修正，例如「想象→想像」「几周→幾週」。
 - **測試**：共用驗收案例從只測 `tw2`、`twp` 擴充到五條正體路線，七個專案讀同一份 3,902 列資料。
+- **授權**：罕用字表取自 Unicode 的 Unihan 資料，附上 Unicode 授權 `LICENSE-UNICODE.txt`。
 - **與其他語言一致**：npm 的 `opencc-data` 與其他移植版有幾個詞條不同，造成「吃饭→喫飯」「并发布→併發布」「儲存變更」反查成「保存更改」。改由 `src/custom/BaseCorrections.js` 在建置時修正，詞庫內容現在與其他六個專案完全相同。
 
 ## [1.2.11] - 2026-12-25
