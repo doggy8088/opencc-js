@@ -4,14 +4,14 @@ export const variants2standard = {
   tw: ['TWVariantsRev', 'TWVariantsRevPhrases'],
   tw2: ['TWVariantsRev', 'TWPhrasesCustomRev', 'TW2TaiRev'],
   tw2g: ['TWVariantsRev', 'TWPhrasesCustomRev', 'TW2TaiRev'], // 用詞與 tw2 相同，都寫「軟體、程式碼」
-  twp: ['TWVariantsRev', 'TWVariantsRevPhrases', 'TWPhrasesRev'],
+  twp: ['TWVariantsRev', 'TWVariantsRevPhrases', 'TWPhrasesRev', 'TaiwanQualityTWPRev'],
   jp: ['JPVariantsRev', 'JPShinjitaiCharacters', 'JPShinjitaiPhrases'],
 };
 
 export const standard2variants = {
-  cn: ['TSCharacters', 'TSPhrases'],
+  cn: ['TSCharacters', 'TSPhrases', 'TaiwanQualityToCN'],
   hk: ['HKVariants'],
-  tw: ['TWVariants'],
+  tw: ['TWVariants', 'TaiwanQualityTW'],
   tw2: ['TWVariants', 'TWPhrasesCustom', 'TW2Tai', 'TaiwanQualityTW2'],
   tw2g: ['TWVariants', 'TWPhrasesCustom', 'TW2Tai', 'TaiwanQualityTW2', 'TaiwanQualityTW2G'], // 一般文件：後面的詞條蓋過 tw2
   twp: ['TWVariants', 'TWPhrasesIT', 'TWPhrasesName', 'TWPhrasesOther', 'TaiwanQualityTWP'],
