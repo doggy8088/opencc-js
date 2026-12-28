@@ -139,6 +139,7 @@ opencc input.txt cn tw2 > output.txt
 - `cn` - 簡體中文（中國）
 - `tw` - 繁體中文（台灣）
 - `tw2` - 繁體中文（台灣，含自訂詞組）
+- `tw2g` - 繁體中文（台灣，給法律、醫藥、新聞等一般文件使用）
 - `twp` - 繁體中文（台灣，含更多詞組）
 - `hk` - 繁體中文（香港）
 - `jp` - 日文新字體
@@ -263,6 +264,7 @@ console.log(converter('漢語')); // 輸出：汉语
 | `cn`   | 簡體中文（中國大陸）                                       | 汉语、计算机                    |
 | `tw`   | 繁體中文（臺灣）                                           | 漢語、電腦                      |
 | `tw2`  | 繁體中文（臺灣）+ 常見詞彙（TWVariants + TWPhrasesCustom + TW2Tai） | 漢語、影片（视频 → 影片）、台北 |
+| `tw2g` | `tw2` 的一般文件版，保留「程序、對象、設置」等詞               | 漢語、影片、行政程序、台北 |
 | `twp`  | 繁體中文（臺灣）+ 慣用詞轉換                               | 漢語、計程車（出租车 → 計程車） |
 | `hk`   | 繁體中文（香港）                                           | 漢語、電腦                      |
 | `jp`   | 日本新字體                                                 | 漢語、国語                      |
@@ -273,6 +275,7 @@ console.log(converter('漢語')); // 輸出：汉语
 - `t` 是 OpenCC 的內部標準格式，除非您清楚了解其用途，否則不建議使用
 - `tw2` 僅包含 TWVariants 與內建的常見詞彙字典 `TWPhrasesCustom`、`TW2Tai`，適合技術文件、開發相關用語
 - `tw2` 的「台／臺」規則：日常用語一律用「台」（台北、舞台、電視台），「颱」「檯」不變（颱風、櫃檯）；正式名稱保留「臺」（國立臺灣大學、臺北市政府、新臺幣），清單在 `src/custom/TW2TaiProperNouns.js`。輸入寫成「台」的正式名稱也會統一成「臺」（台北市政府 → 臺北市政府）。因為 tw2 轉回其他地區時不會把「台」改回「臺」，`tw → tw2 → tw` 不保證能還原原文（臺北 → 台北 → 台北）
+- `tw2g` 給法律、醫藥、新聞等一般文件使用，例如「行政程序」不會轉成「行政程式」，「设置专责机构」保留「設置」；「应用程序、系统设置」這類明確的軟體用語仍會轉換
 - `twp` 包含臺灣慣用詞彙的轉換，例如「出租车」會轉換為「計程車」
 
 ### 常用轉換範例
@@ -606,12 +609,14 @@ handler.restore(); // 還原
 - `Locale.from`: 來源地區字典
   - `Locale.from.cn`: 簡體中文（大陸）
   - `Locale.from.tw`: 繁體中文（臺灣）
+  - `Locale.from.tw2g`: 繁體中文（臺灣，一般文件，與 `tw2` 相同）
   - `Locale.from.twp`: 繁體中文（臺灣，含慣用詞）
   - `Locale.from.hk`: 繁體中文（香港）
   - `Locale.from.jp`: 日本新字體
 - `Locale.to`: 目標地區字典
   - `Locale.to.cn`: 簡體中文（大陸）
   - `Locale.to.tw`: 繁體中文（臺灣）
+  - `Locale.to.tw2g`: 繁體中文（臺灣，一般文件）
   - `Locale.to.twp`: 繁體中文（臺灣，含慣用詞）
   - `Locale.to.hk`: 繁體中文（香港）
   - `Locale.to.jp`: 日本新字體
@@ -774,4 +779,4 @@ git push origin v1.2.0
 
 ## 台灣詞彙品質改善
 
-`tw2` / `twp` 的共用詞彙規則、語境限制、測試結果與效能對照，請見 [台灣詞彙品質說明](https://github.com/doggy8088/opencc-rust/blob/main/quality/README.md)。
+`tw2` / `tw2g` / `twp` 的共用詞彙規則、語境限制、測試結果與效能對照，請見 [台灣詞彙品質說明](https://github.com/doggy8088/opencc-rust/blob/main/quality/README.md)。

@@ -8,7 +8,7 @@ const cases = readFileSync(new URL('./taiwan-quality.tsv', import.meta.url), 'ut
 const routes = [...new Set(cases.map(([route]) => route))];
 
 it('covers every Traditional route', () => {
-  expect(routes).toEqual(['t', 'tw', 'hk', 'tw2', 'twp']);
+  expect(routes).toEqual(['t', 'tw', 'hk', 'tw2', 'twp', 'tw2g']);
 });
 
 for (const to of routes) {
@@ -19,7 +19,7 @@ for (const to of routes) {
       it(source, () => {
         expect(convert(source)).toBe(expected);
         expect(convert(expected)).toBe(expected);
-        if (to === 'tw2' || to === 'twp') expect(expected).not.toMatch(/[賬羣]/u);
+        if (['tw2', 'twp', 'tw2g'].includes(to)) expect(expected).not.toMatch(/[賬羣]/u);
       });
     }
   });

@@ -2,7 +2,7 @@ import fs from 'fs';
 import { variants2standard, standard2variants, presets } from './src/data-config.js';
 import { fileURLToPath } from 'url';
 import TWPhrasesCustom from './src/custom/TWPhrasesCustom.js';
-import { cn, tw2, twp } from './src/custom/TaiwanQuality.js';
+import { cn, tw2, tw2g, twp } from './src/custom/TaiwanQuality.js';
 import baseCorrections from './src/custom/BaseCorrections.js';
 import { buildTw2Tai } from './tools/gen-tw2-tai.mjs';
 
@@ -25,6 +25,7 @@ function reversePhrases(phrases) {
 const customDicts = {
   TaiwanQualityCN: cn,
   TaiwanQualityTW2: tw2,
+  TaiwanQualityTW2G: tw2g,
   TaiwanQualityTWP: twp,
   TWPhrasesCustom,
   TWPhrasesCustomRev: reversePhrases(TWPhrasesCustom),

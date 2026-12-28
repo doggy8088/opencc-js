@@ -43,6 +43,7 @@ if (!file || !from || !to) {
   console.error('  cn   - Simplified Chinese (China)');
   console.error('  tw   - Traditional Chinese (Taiwan)');
   console.error('  tw2  - Traditional Chinese (Taiwan) with custom phrases');
+  console.error('  tw2g - Traditional Chinese (Taiwan) for general documents');
   console.error('  twp  - Traditional Chinese (Taiwan) with more phrases');
   console.error('  hk   - Traditional Chinese (Hong Kong)');
   console.error('  jp   - Japanese Shinjitai');

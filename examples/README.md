@@ -8,7 +8,7 @@
 | --- | --- |
 | [basic-conversion](basic-conversion/) | Node.js 基本簡體轉臺灣繁體。 |
 | [no-phrase-conversion](no-phrase-conversion/) | 只做字形轉換，不套用地區詞彙。 |
-| [locale-differences](locale-differences/) | 比較 `t`、`tw`、`tw2`、`twp`、`hk`、`jp` 的輸出。 |
+| [locale-differences](locale-differences/) | 比較 `t`、`tw`、`tw2`、`tw2g`、`twp`、`hk`、`jp` 的輸出。 |
 | [custom-dictionary](custom-dictionary/) | 使用 `CustomConverter` 與 `ConverterFactory` 串接自訂詞典。 |
 | [browser-html-conversion](browser-html-conversion/) | 在瀏覽器中轉換 DOM 文字與 `lang` 屬性。 |
 

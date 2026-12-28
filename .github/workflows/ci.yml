@@ -191,6 +191,7 @@ jobs:
             - `cn` - Simplified Chinese (China)
             - `tw` - Traditional Chinese (Taiwan)
             - `tw2` - Traditional Chinese (Taiwan) with custom phrases
+            - `tw2g` - Traditional Chinese (Taiwan) for general documents
             - `twp` - Traditional Chinese (Taiwan) with more phrases
             - `hk` - Traditional Chinese (Hong Kong)
             - `jp` - Japanese Shinjitai
